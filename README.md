@@ -3,10 +3,10 @@
 Sprint 1 Project for IIT Roorkee PG Certification in AI-Enabled Cybersecurity
 
 ### 👥 Team
-- Member 1 - IR Lead
-- Member 1 - Documentation Lead
-- Member 2 - Threat Analyst
-- Member 2 - Scrum Master
+- KARNAMUGHILHAN R - IR Lead
+- Soumil Verma - Documentation Lead
+- KARNAMUGHILHAN R - Threat Analyst
+- KARNAMUGHILHAN R - Scrum Master
 
 ## 📘 Project Overview
 This repository contains our Ransomware Incident Response Framework research, completed during Sprint 1 (2 weeks).
